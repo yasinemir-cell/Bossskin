@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "bossskin",
+  "version": "${version}",
+  "name": "Boss Skin",
+  "description": "Client-side mod: MMO boss'larini vanilla bir mob (varsayilan iskelet) olarak gosterir. Item'lara dokunmaz.",
+  "authors": ["Boss Skin"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.bossskin.BossSkinClient"]
+  },
+  "mixins": ["bossskin.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ["1.21", "1.21.1"],
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
