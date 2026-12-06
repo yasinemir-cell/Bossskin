@@ -8,6 +8,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Zip'i ac
+        run: unzip -o bossskin-mod.zip -d project
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -16,7 +18,8 @@ jobs:
         with:
           gradle-version: 8.10.2
       - run: gradle build
+        working-directory: project/bossskin
       - uses: actions/upload-artifact@v4
         with:
           name: bossskin-mod
-          path: build/libs/*.jar
+          path: project/bossskin/build/libs/*.jar
